@@ -1,0 +1,6 @@
+metal-fft-2d-convolve
+*.o
+*.metallib
+__pycache__/
+.DS_Store
+verify_tmp/
